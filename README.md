@@ -6,8 +6,6 @@
 [![Express](https://img.shields.io/badge/Express-5.x-000000?logo=express&logoColor=white)](https://expressjs.com)
 [![Zoho CRM](https://img.shields.io/badge/Zoho%20CRM-API%20v6-E42527?logo=zoho&logoColor=white)](https://www.zoho.com/crm/)
 
-**Live demo →** [syncora-production-d7e1.up.railway.app](https://syncora-production-d7e1.up.railway.app)
-
 ---
 
 ## What It Does
